@@ -1,0 +1,849 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "Google Sans" , 'Times New Roman', Times, serif;
+    background-color: black;
+    overflow: hidden;
+    color: aliceblue;
+
+}
+
+.main{  
+    height: 100vh;
+    width: 100vw;
+    display: grid;
+    grid-template-rows: repeat(12,1fr);
+    grid-template-columns: repeat(12,1fr);
+    
+}
+
+.nav{
+    background-color: #121212;
+    border-radius: 0.3rem;
+    margin: 0.1rem;
+    
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    opacity: 0.4;
+
+}
+
+div img {
+    width: 1.25rem;
+    height: 1.25rem;
+    object-fit: contain;
+    vertical-align: middle;
+    opacity: 0.4;
+    margin: 0.3rem 0.8rem 0.7rem 0.3rem;
+    margin-top: 0.4rem;
+
+}
+
+img:hover,a:hover{
+    text-decoration: none;
+    color: white;
+    opacity: 1;
+
+}
+
+.main > div{
+    margin: 0.3rem;
+
+}
+
+.sidebar1{
+    background-color: rgb(0, 0, 0);
+    grid-row: 1/span 11;
+    grid-column: 1/ span 2;
+    margin-right: 0.75rem;
+
+}
+
+.library{
+    background-color: #121212;
+    border-radius: 0.5rem;
+    margin: 0.2rem;
+    margin-top: 0.4rem;
+    height: 100%;
+    
+}
+
+.option{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.6rem;
+
+}
+
+.lib-option img{
+    height: 1.4rem;
+    width: 1.4rem; 
+
+}
+
+.boxes{
+    height: 8.5rem;
+    background-color: #232323;
+    border-radius: 0.75rem;
+    margin: 0.75rem 0.75rem 0;
+    padding: 0.5rem 1rem; 
+
+}
+
+.boxs1{
+    font-size: 1rem;
+    font-weight: 900;
+
+}
+
+.box2{
+    opacity: 0.6;
+
+}
+
+.btn1{
+    background-color: #fff;
+    border-radius: 100px;
+    border: none;
+    padding: 0.25rem 1rem;
+    font-weight: 700;
+    height: 2rem;
+    width: fit-content;
+
+}
+
+
+.twodiv{
+    background-color: #121212;
+    grid-column: 3/span 12;
+    grid-row: 1/span 12;
+    border-radius: 0.5rem;
+    padding:0  1.5rem 0 1.5rem;
+
+}
+
+.profile_header{
+    display: flex;
+    position: sticky;
+
+    
+}
+.profile_exp1{
+    display: flex;
+    align-items: center;
+    position: sticky;
+    left: 15%;
+
+}
+.profile_exp{
+    height: 2.5rem;
+    display: flex;
+    align-items: center;  
+    position: sticky;
+    left: 80%;
+
+}
+
+.profile_exp > .same {
+    margin: 0.5rem;
+    display: inline-block;
+    border-radius: 2rem;
+    padding: 0.5rem 1rem 1rem;
+    font-weight: 500;
+    height: 2rem;
+    width: fit-content; 
+
+}
+
+#exp{
+    background-color: aliceblue;
+    color: black;
+    border: none;
+    
+}
+
+#prem{
+    background-color: black;
+    color: white;
+    border: none;
+
+}
+
+@media (max-width:1000px) {
+
+    .hide{
+        display: none;
+    }
+    #exp{
+        display: none;
+    }
+
+}
+
+.cards{  /* this is for side scroll bar */
+    height: 38.5rem;
+    overflow-y: auto;
+    margin: 0.5rem;
+
+}
+
+.card{
+    background-color: #232323;
+    width: 170px;
+    border-radius: 0.5rem;
+    margin-left: 2rem;
+    margin-top: 1.5rem;
+    height: 270px;
+    
+}
+
+.card-img{
+    height: 9rem;
+    width: 9rem;
+    margin: 0.7rem 0 0 0.9rem;
+    border-radius: 0.5rem;
+    opacity: 1;
+
+}
+
+.card-title{
+    font-weight: 700;
+    margin-left: 0.5rem;
+
+}
+
+.card-info{
+    margin-left: 0.5rem;
+    opacity: 0.7;
+    font-size: 0.9rem;
+    
+}
+
+.card-flex{
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.footer{
+   margin-top: 1rem;
+    height: 200px;
+    margin-left: 2rem;
+    margin-bottom: 5rem;
+    display: flex;
+    align-items: center;
+    
+}
+
+.line{
+    width: 90%;
+    height: 30%;
+    border-top: 1px solid white;
+    opacity: 0.4;
+}
+
+
+.threediv{
+    background-color:black;
+    grid-column: 1/span 12;
+    grid-row: 12/span 12;
+    display: flex;
+    
+   
+    
+}
+.album{
+    display: flex;
+    width: 30%;
+    background-color: #232323;
+    margin: 0.2rem 0.5rem 0 0.5rem;
+    border-radius: 0.5rem;
+}
+
+.album-card > img{
+    opacity: 1;
+    margin-left: 1rem;
+}
+.album-card{
+    display: flex;
+    gap: 2px;
+    width: 25%;
+    align-items: center;
+    
+}
+
+.inside1{
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0.3rem 0 0 0;
+}
+
+.inside2{
+    font-size: 0.5rem;
+    opacity: 0.7;
+    
+    
+}
+
+.img-song{
+    height: 3rem;
+    width: 2.4rem;
+    border-radius: none;
+    margin: 0.2rem 0.2rem 0.2rem 1rem;
+}
+
+
+.player{
+    width: 40%;
+    background-color: #232323;
+    margin: 0.2rem 0.5rem 0 0.5rem;
+    border-radius: 0.5rem;
+    
+
+}
+
+.upperdiv{
+    margin-left: 7rem;
+    margin-right: 2rem;
+}
+
+.upperdiv > img{
+    opacity: 1;
+    height: 0.9rem;
+    width: 0.9rem;
+    margin-left: 1.5rem;
+    margin-right: 1.5rem;
+    
+
+}
+
+.lowerdiv{
+    display: flex;
+    align-items: center;
+    margin-left: 3rem;
+    
+}
+
+.lowerdiv > div{
+    margin-left: 1rem;
+    
+
+
+}
+
+
+.controles{
+    display: flex;
+    width: 30%;
+    background-color: #232323;
+     margin: 0.2rem 0.5rem 0 0.5rem;
+     border-radius: 0.5rem;
+     align-items: center;
+}
+
+.controles > img{
+    opacity: 1;
+    margin-left: 1.5rem;
+}
+
+.line1{
+    width: 40%;
+    height: 2%;
+    border-top: 3px solid rgb(255, 255, 255);
+
+}
+
+.line2{
+     width: 20%;
+    height: 2%;
+    border-top: 2px solid rgb(0, 0, 0);
+    margin-right: 3rem;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+   Do not remove existing CSS
+================================= */
+
+/* Large Laptop */
+@media screen and (max-width: 1130px) {
+
+    .sidebar1 {
+        grid-column: 1 / span 3;
+    }
+
+    .twodiv {
+        grid-column: 4 / span 9;
+    }
+
+    .card {
+        margin-left: 1rem;
+        height: 250px;
+    }
+
+    .upperdiv {
+        margin-left: 3rem;
+        margin-right: 1rem;
+    }
+
+    .upperdiv > img {
+        margin-left: 1rem;
+        margin-right: 1rem;
+    }
+
+    .img-song{
+       height: 3rem;
+       width: 2.4rem;
+    }
+    .threediv{
+        z-index: 1;
+        margin: 0 0 0 0;
+    }
+
+}
+
+/* Tablet */
+@media screen and (max-width: 900px) {
+
+    .sidebar1 {
+        grid-column: 1 / span 3;
+    }
+
+    .twodiv {
+        grid-column: 4 / span 9;
+        padding: 0 1rem;
+    }
+
+    .btn1{
+        font-size: 10px;
+    }
+
+    .library {
+        overflow-y: auto;
+    }
+
+    .boxes{
+        height: 11rem;
+    }
+
+    .card {
+        width: 150px;
+        height: 250px;
+        margin-left: 0.5rem;
+    }
+
+    .card-img {
+        width: 8rem;
+        height: 8rem;
+        margin-left: 0.7rem;
+    }
+
+    .card-flex {
+        gap: 0.5rem;
+    }
+
+    .album {
+        width: 25%;
+    }
+    .inside1{
+        font-size: 12px;
+        margin-top: 0.2rem;
+    }
+    .inside2{
+        font-size: 8px;
+    }
+    .album-card > .img-icon{
+          height: 0.9rem;
+          width: 0.9rem;
+          margin: 0 0.3rem 0 0.3rem;
+    }
+
+    .player {
+        width: 45%;
+    }
+
+    .controles {
+        width: 30%;
+    }
+
+    .upperdiv {
+        margin-left: 5rem;
+       
+    }
+
+    .upperdiv > img {
+        margin-left: 0.5rem;
+        margin-right: 0.5rem;
+    }
+    .lowerdiv{
+        position: relative;
+        bottom: 0.5rem;
+        margin-left: 1rem;
+    }
+
+    .controles > img {
+        margin-left: 0.5rem;
+    }
+
+    .img-song{
+       height: 3rem;
+       width: 2.4rem;
+    }
+
+}
+
+/* Mobile Devices */
+@media screen and (max-width: 600px) {
+
+    .main {
+        grid-template-columns: repeat(12, 1fr);
+        grid-template-rows: repeat(12, 1fr);
+    }
+
+    .sidebar1 {
+        display: none;
+    }
+
+    .twodiv {
+        grid-column: 1 / span 12;
+        grid-row: 1 / span 11;
+        padding: 0 0.7rem;
+        margin: 0.2rem;
+    }
+
+    .profile_header {
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .profile_exp1 {
+        left: 0;
+    }
+
+    .profile_exp {
+        left: 0;
+    }
+
+    .profile_exp > .same {
+        margin: 0.2rem;
+    }
+
+    #exp {
+        display: none;
+    }
+
+    .cards {
+        height: calc(100% - 3rem);
+        overflow-y: auto;
+    }
+
+    .cards h1 {
+        font-size: 1.3rem;
+    }
+
+    .card-flex {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+    }
+
+    .card {
+        width: 140px;
+        height: 230px;
+        margin: 0.5rem;
+    }
+
+    .card-img {
+        width: 7.5rem;
+        height: 7.5rem;
+        margin: 0.6rem 0 0 0.7rem;
+    }
+
+    .card-title {
+        font-size: 0.9rem;
+    }
+
+    .card-info {
+        font-size: 0.75rem;
+    }
+
+    .footer {
+        margin-left: 0.5rem;
+    }
+
+    /* Bottom Music Player */
+
+    .threediv {
+        grid-column: 1 / span 12;
+        grid-row: 12 / span 1;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 0.2rem;
+        gap: 0.2rem;
+    }
+
+    .album {
+        width: 35%;
+        margin: 0;
+        height: 90%;
+    }
+
+    .album-card {
+        width: 100%;
+        gap: 0;
+    }
+
+    .img-song {
+        width: 2.4rem;
+        height: 2rem;
+        margin-bottom: 0.4rem;
+        
+    }
+
+    .inside1 {
+        font-size: 0.7rem;
+    }
+
+    .inside2 {
+        font-size: 0.55rem;
+    }
+
+    .album-card > img:not(.img-song) {
+        display: none;
+    }
+
+    .player {
+        width: 65%;
+        height: 90%;
+        margin: 0;
+    }
+
+    .upperdiv {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        height: 50%;
+    }
+
+    .upperdiv > img {
+        width: 0.8rem;
+        height: 0.8rem;
+        margin: 0 0.4rem;
+    }
+
+    .lowerdiv {
+        justify-content: center;
+        margin: 0;
+        font-size: 0.65rem;
+    }
+
+    .lowerdiv > div {
+        margin-left: 0.3rem;
+    }
+
+    .line1 {
+        width: 35%;
+    }
+
+    .line2 {
+        width: 15%;
+        margin-right: 0.3rem;
+    }
+
+    .controles {
+        display: none;
+    }
+
+}
+
+/* Very Small Mobile Devices */
+@media screen and (max-width: 380px) {
+
+    .card {
+        width: 125px;
+        height: 215px;
+    }
+
+    .card-img {
+        width: 6.5rem;
+        height: 6.5rem;
+    }
+
+    .cards h1 {
+        font-size: 1.1rem;
+    }
+
+    .album {
+        width: 32%;
+    }
+
+    .player {
+        width: 68%;
+    }
+
+    .inside1 {
+        font-size: 0.6rem;
+    }
+
+    .inside2 {
+        font-size: 0.5rem;
+    }
+
+    .upperdiv > img {
+        margin: 0 0.25rem;
+    }
+    .img-song{
+       height: 2rem;
+       width: 1.8rem;
+       margin-right: 0.2rem;
+    }
+}
+
+
+
+/* Extra Small Mobile - 280px */
+
+@media screen and (max-width: 280px) {
+
+    .main {
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+        width: 100%;
+    }
+
+    /* Sidebar */
+    .sidebar1 {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        margin: 0;
+        flex-shrink: 0;
+    }
+
+    /* Home and Search in one line */
+    .nav {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        
+    }
+
+    .nav-option {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav-option img {
+        width: 1rem;
+        height: 1rem;
+        margin: 0.2rem;
+    }
+
+    .nav-option a {
+        font-size: 0.75rem;
+    }
+    
+    .library{
+        display: none;
+    }
+    
+
+    /* Cards below sidebar */
+    .twodiv {
+        width: auto;
+        min-height: 0;
+        flex: 1;
+        margin: 0.2rem;
+        padding: 0.5rem;
+        overflow: hidden;
+    }
+
+    .profile_header {
+        display: none;
+    }
+
+    .cards {
+        height: 100%;
+        overflow-y: auto;
+        margin: 0.2rem;
+    }
+
+    .cards h1 {
+        font-size: 1rem;
+    }
+
+    .card-flex {
+        justify-content: center;
+        gap: 0.3rem;
+    }
+
+    .card {
+        width: 115px;
+        height: 190px;
+        margin: 0.3rem;
+    }
+
+    .card-img {
+        width: 6rem;
+        height: 6rem;
+        margin: 0.5rem;
+    }
+
+    .card-title {
+        font-size: 0.7rem;
+    }
+
+    .card-info {
+        font-size: 0.6rem;
+    }
+
+    /* Player at bottom */
+    .threediv {
+        width: 100%;
+        height: 55px;
+        
+    }
+    .player{
+        width: 80%;
+        margin-left: 0.9rem;
+    }
+
+    .upperdiv {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 50%;
+        margin: 0;
+    }
+
+    .album{
+        display: none;
+    }
+
+    .upperdiv > img {
+        width: 0.65rem;
+        height: 0.65rem;
+        margin: 0 0.2rem;
+    }
+
+    .lowerdiv {
+        justify-content: center;
+        margin: 0;
+        font-size: 0.5rem;
+    }
+
+    .controles {
+        display: none;
+    }
+
+}
